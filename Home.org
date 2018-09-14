@@ -5,7 +5,7 @@
 ### This repository contains the code written in the book written by 
  Dr. M. O. Faruque Sarker, 
  Sam Washington!
-[Networking with Python](https://www.tertiarycourses.com.sg/media/catalog/product/cache/1/image/512x/040ec09b1e35df139433887a97daa66f/p/y/python-network-programming-training.jpg)
+[Networking with Python]
 [[https://www.tertiarycourses.com.sg/media/catalog/product/cache/1/image/512x/040ec09b1e35df139433887a97daa66f/p/y/python-network-programming-training.jpg]]
 
 The following topics are included in this book and the code of the book is given chapter wise 
