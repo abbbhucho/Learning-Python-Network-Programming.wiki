@@ -6,7 +6,7 @@
  Dr. M. O. Faruque Sarker, 
  Sam Washington!
 [Networking with Python](https://www.tertiarycourses.com.sg/media/catalog/product/cache/1/image/512x/040ec09b1e35df139433887a97daa66f/p/y/python-network-programming-training.jpg)
-
+[[https://www.tertiarycourses.com.sg/media/catalog/product/cache/1/image/512x/040ec09b1e35df139433887a97daa66f/p/y/python-network-programming-training.jpg]]
 
 The following topics are included in this book and the code of the book is given chapter wise 
 1.  An introduction to TCP/IP networks ---> Chapter 1, Network Programming and Python, introduces core networking concepts 
